@@ -49,7 +49,7 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                 href: https://github.com/SYSU-SCC
             footer: |
               <div>
-                (C) 2012-2025 SYSU-SCC
+                (C) 2012-2026 SYSU-SCC
               </div>
             jekyll-toc: # <https://github.com/allejo/jekyll-toc>
               enable: true
