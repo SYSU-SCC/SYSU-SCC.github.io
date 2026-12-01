@@ -12,7 +12,9 @@ Every December, we hold recruitment and selection events. We welcome first- and 
 ## Past Recruitment Events
 
 [2026 Recruitment Event](https://mp.weixin.qq.com/s/e-3gr8UyyCMq_PFuFg3PGQ)
+
 [2025 Recruitment Event](https://mp.weixin.qq.com/s/sqbpZUHcIRn3pxuLSrKFRg)
+
 [2024 Recruitment Event](https://mp.weixin.qq.com/s/VnJY7KWTD-F2bIDi4onXjg)
 
 ## Discuss with us
