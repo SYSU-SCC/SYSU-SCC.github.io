@@ -27,7 +27,7 @@ Numbers inside parentheses stand for academic years in which members were recrui
 
 ## Grade 24
 - [Zixuan Zheng](https://uniya.work/) (24')
-- Haoxiang Yang (24')
+- [Haoxiang Yang](https://cr4c1an.github.io/) (24')
 - Hengrui Zhang (24')
 - Min Chen (24')
 - Yuyang Lu (25')
