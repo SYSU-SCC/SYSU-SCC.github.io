@@ -14,11 +14,23 @@ layout: comments
 
 Numbers inside parentheses stand for academic years in which members were recruited.
 
+## Grade 25
+- Yanyu Du (25')
+- Tianxing Huang (25')
+- Yongxin Mo (25')
+- Deliang Wu (25')
+- Zeming Chen (25')
+- Jinhe Liu (25')
+- Huanjie Zhong (25')
+- Chenyi Yu (25')
+- Qiyang Huang (25')
+
 ## Grade 24
-- Zixuan Zheng (24')
+- [Zixuan Zheng](https://uniya.work/) (24')
 - Haoxiang Yang (24')
 - Hengrui Zhang (24')
 - Min Chen (24')
+- Yuyang Lu (25')
 
 ## Grade 23
 - Haoquan Chen (23')

@@ -5,15 +5,21 @@ layout: comments
 
 |           Year            | Rank |                        Notes                        |
 | :-----------------------: | :--: | :-------------------------------------------------: |
-|[ASC25][asc25]                    |  6   | Group Competition Award, [News][asc25-news] | 
-|[ISC25(Virtual)][isc25]    |  1   |[News][isc25-news]|
-|[MCC25][mcc25]             |  1   |[News][mcc25-news] |
-|[MCC25][mcc25]             |  3   |[News][mcc25-news] |
-|[ISC24(Virtual)][isc24]    |  1   |[News][isc24-news]|
-|[ASC24][asc24]             |  2   |[News][asc24-news]|
-|[PRA23][pra23]             |  1   |[News][pra23-news]|
-|[ASC22-23][asc22-23]|8|Application Innovation Award, [News][asc22-23-news]|
-|      [SC22(Virtual)][sc22]         |  1   |                 [News][sc22-news]                   |
+|[SCC Connect@SC26][scn26]  |  6   |                                                     |
+|[PAC26][pac26]             |  7   |[News][pac26-news]                                   |
+|[PAC26][pac26]             |  8   |[News][pac26-news]                                   |
+|ISC26                      |  6   |                                                     |
+|ASC26                      | Second Prize |                                             |
+|[ASC25][asc25]             |  6   | Group Competition Award, [News][asc25-news]         | 
+|[ISC25(Virtual)][isc25]    |  1   |[News][isc25-news]                                   |
+|[MCC25][mcc25]             |  1   |[News][mcc25-news]                                   |
+|[MCC25][mcc25]             |  3   |[News][mcc25-news]                                   |
+|[IndySCC@SC24][indyscc24]  |  2   |   Second Place                                      |
+|[ISC24(Virtual)][isc24]    |  1   |[News][isc24-news]                                   |
+|[ASC24][asc24]             |  2   |[News][asc24-news]                                   |
+|[PRA23][pra23]             |  1   |[News][pra23-news]                                   |
+|[ASC22-23][asc22-23]       |  8   |Application Innovation Award, [News][asc22-23-news]  |
+|[SC22(Virtual)][sc22]      |  1   |                 [News][sc22-news]                   |
 |      [ISC22][isc22]       |  2   |                 [News][isc22-news]                  |
 |     [IPCC21][ipcc21]      |  3   |                 [News][ipcc21-news]                 |
 |      [PRA21][pra21]       |  3   |                 [News][pra21-news]                  |
@@ -37,12 +43,16 @@ layout: comments
 |           ASC13           |  4   |  Application Innovation Award, [News][asc13-news]   |
 |           ASC12           |  4   |                 [News][asc12-news]                  |
 
+[scn26]: https://sc26.supercomputing.org/students/scc-connect/
+[pac26-news]: https://mp.weixin.qq.com/s/UMiyQR66fhOVpmJ_SqAB1w
+[pac26]: https://mp.weixin.qq.com/s/k2GeAO4MQuY_3LTYvJeBzg
 [mcc25-news]: https://mp.weixin.qq.com/s/_N5TST9aRpuzRDGlnbO9kw
 [mcc25]: http://www.paraedu.org.cn/enterstep/index?id=14&groupTag=MCC
 [asc25]: http://www.asc-events.net/StudentChallenge/index.html
 [asc25-news]: https://mp.weixin.qq.com/s/7RwfpnVCpmAKXI0CtqVA9A
 [isc25-news]: https://www.sysu.edu.cn/news/info/2161/1389591.htm
 [isc25]:https://isc-hpc.com/program/student-cluster-competition/
+[indyscc24]: https://sc24.supercomputing.org/students/indyscc/
 [isc24-news]: https://www.sysu.edu.cn/news/info/2161/1202251.htm
 [isc24]: https://www.isc-hpc.com/student-cluster-competition-2024.html
 [asc24-news]: https://mp.weixin.qq.com/s?__biz=MzAwNzczODEzMw==&mid=2653119198&idx=1&sn=3d5efd8e6c283f058c4828f867681461

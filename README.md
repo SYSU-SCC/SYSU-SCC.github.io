@@ -5,6 +5,10 @@ layout: page
 
 We are Student Cluster Competition Team at Sun Yat-sen University, and conduct research in the broad area of high performance computing and cluster systems.
 
+## 2026
+
+![SYSU-SCC-2026](./assets/image/2026-09.webp)
+
 ## 2023
 
 ![SYSU-SCC-2023](./assets/image/2023-12.webp)
