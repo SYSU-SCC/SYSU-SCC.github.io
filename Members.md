@@ -79,7 +79,7 @@ Numbers inside parentheses stand for academic years in which members were recrui
 - Zhihan Jiang (20')
 - Wenkai Shao (20')
 - Jingrun Zhang (20')
-- [Hongbin Zhang](https://www.zhang-hb.com) (20')
+- [Hongbin Zhang](https://zhanghb55.github.io) (20')
 - Xianlong Luo (20')
 - Zhengxi Liu (20')
 - Jiazhen Gan (19')
